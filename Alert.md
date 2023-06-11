@@ -1,1 +1,1 @@
-Visit http://evilhost.com/
+Visit http://evil.com
